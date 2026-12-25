@@ -33,7 +33,7 @@ const projects = [
 ];
 const jobs = [
   ['UBS', 'Associate Director', 'Current order', ['Technology in banking', 'Details withheld. Bank ka mamla hai.'], 'Status: still being served', ['Associate Director in technology.']],
-  ['Accenture', 'Associate Manager', 'From Aug 2019', ['Employee portal APIs in Node.js', 'Daily email digest on Kubernetes CronJobs', 'Live notifications', 'CI/CD pipelines, Oracle Cloud'], 'Tip: automate the timesheet'],
+  ['Accenture', 'Associate Manager', 'Aug 2019 to Oct 2025', ['Employee portal APIs in Node.js', 'Daily email digest on Kubernetes CronJobs', 'Live notifications', 'CI/CD pipelines, Oracle Cloud'], 'Tip: automate the timesheet'],
   ['Tata Consultancy Services', 'IT Analyst', 'Mar 2015 to Aug 2019', ['Mainframe to AWS migration for a car rental platform, leading a team of 8', 'IMS and DB2 data moved to Couchbase and MongoDB', 'TCP server and EDIFACT parser in Go', 'Assembler rewritten in C'], 'Tip: never trust endianness'],
 ];
 const orders = [
@@ -126,7 +126,7 @@ $('boring').onclick = () => {
 const picks = [...document.querySelectorAll('[data-o]')];
 const pick = i => { picks.forEach((b, k) => b.setAttribute('aria-pressed', k === i)); $('msg').textContent = orders[i]; $('tok').textContent = [42, 404, 418][i]; $('copied').textContent = i == 2 ? '418: I am a teapot. Best possible status code.' : ''; };
 picks.forEach((b, i) => b.onclick = () => pick(i)); pick(0);
-$('copy').onclick = async () => { try { await navigator.clipboard.writeText($('msg').textContent); $('copied').textContent = 'Copied. Now paste it on LinkedIn or in the contact form.'; } catch { $('copied').textContent = 'Copy was blocked. Select the text above instead.'; } };
+$('copy').onclick = async () => { try { await navigator.clipboard.writeText($('msg').textContent); $('copied').textContent = 'Copied. Now paste it on LinkedIn.'; } catch { $('copied').textContent = 'Copy was blocked. Select the text above instead.'; } };
 
 /* ---------- Game: queueing theory, but thirsty ---------- */
 const fresh = () => ({ t: 0, cash: 40, served: 0, lost: 0, heat: 20, q: [], stalls: 1, cache: 0, token: 0, arr: 0, work: 0, on: false, end: '' });
