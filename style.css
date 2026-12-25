@@ -65,7 +65,7 @@ div.tail{display:flex;justify-content:space-around;gap:24px;padding:16px 5vw;bac
 @media(min-width:1200px){#pots li:last-child{grid-column:span 2}}
 
 #jars{background:var(--blue);color:#fff}
-#shelfjars{display:grid;grid-template-columns:repeat(5,1fr);gap:26px}
+#shelfjars{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
 #shelfjars li{display:flex;flex-direction:column}#shelfjars svg{width:100%;max-width:250px;margin:0 auto;border-bottom:0;overflow:visible}
 #shelfjars p{margin:8px 0 14px;flex:1}#shelfjars .big{width:100%;margin-bottom:10px}#shelfjars a:not(.big){padding:10px 0;font-weight:700}
 #shelfjars output{display:block;min-height:52px;font-weight:600;color:var(--gold)}
