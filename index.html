@@ -1,196 +1,162 @@
-
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<head>
+<meta charset="utf-8">
+<title>Uday's Chai Tapri</title>
+<meta name="claude:search" content="Personal portfolio site of a software engineering leader, drawn as an animated Indian roadside chai stall. Visitors pour chai, read skills as a menu card, dunk biscuits to see projects, play a small rush-hour scaling game and break production on purpose. Bright hand-painted truck-art colours, with a plain CV view for recruiters.">
+<meta name="description" content="Uday Singh, Associate Director at UBS. Backend, cloud and AI engineering, served hot from an animated chai stall.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M7 4h18l-3 25H10z' fill='%23c9692b'/%3E%3Cpath d='M7 4h18l-.6 5H7.600z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Courier+Prime:wght@400;700&family=Modak&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+<header>
+  <a class="logo" href="#top">Uday Singh</a>
+  <nav aria-label="Sections">
+    <a href="#menu">Menu</a><a href="#stove">AI</a><a href="#jars">Projects</a><a href="#rush">Game</a><a href="#order">Contact</a>
+  </nav>
+  <button id="boring" aria-pressed="false">Boring recruiter mode</button>
+</header>
 
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.1.1/css/all.css" integrity="sha384-O8whS3fhG2OnA5Kas0Y9l3cfpmYjapjI0E4theH4iuMD+pLhbf6JI0jIMfYcK3yZ" crossorigin="anonymous">
-    <style>
-    @media screen and (max-width: 991px) {   /* Whatever size you call "Mobile" */
-        .mainHeadImgcol { 
-            display: none; 
-        }
-    }
-    </style>
-    <link rel="icon" href="img/profile.png" type="image/png">
-    <title>Uday Singh</title>
-  </head>
-  <body>
-<!-- Nav bar starts -->
-<nav class="navbar navbar-expand-lg navbar-light">
-    <!-- <a class="navbar-brand" href="">tindog</a> -->
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02">
-        <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
-        <ul class="navbar-nav ml-auto">
-            <li class="nav-item">
-                <a class="nav-link active" style="color:blue;font-size:18px; padding-right: 35px;"
-                    href="index.html"><strong>Home</strong></a>
-            </li>
-            <!-- <li class="nav-item">
-                <a class="nav-link" style="color:blue;font-size:18px; padding-right: 35px;" href="/covid">COVID-19
-                    Tracker</a>
-            </li> -->
-            <li class="nav-item">
-                <a class="nav-link" style="color:blue;font-size:18px; padding-right: 35px;"
-                    href="https://github.com/udaysingh236" target="_blank">GitHub</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" style="color:blue;font-size:18px; padding-right: 35px;"
-                    href="https://www.qwiklabs.com/public_profiles/4f68e39d-710f-4656-80ed-63476f0f2523"
-                    target="_blank">QwikLab</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" style="color:blue;font-size:18px; padding-right: 80px;" href="contact.html">Contact</a>
-            </li>
-        </ul>
-    </div>
-</nav>
-<!-- Nav bar ends -->
-<br>
-
-<!-- Main body start -->
-<div class="container">
-    <br>
+<main id="fun">
+<section id="top" class="hero">
+  <svg class="city" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path fill="#e77f8d" d="M0 300V170h70v-50h60v70h50V90h70v100h60v-40h80v60h60V60l30-30 30 30v150h70v-80h70v60h60V100h80v90h60V70h50v120h80v-60h70v70h60V50h60v140h70v-70h70v60h60V110h70v70h60v120z"/>
+    <path fill="#b9527c" d="M0 300v-70h90v-50h80v60h110v-40h60v50h120v-80h70v70h140v-40h90v50h130v-90h60v80h130v-50h90v60h120v-70h80v60h110v-40h70v100z"/>
+    <g id="lights"></g>
+  </svg>
+  <div class="rain" aria-hidden="true"></div>
+  <div class="hello">
+    <h1>Uday Singh</h1>
+    <p>Associate Director at UBS by day, chai-powered engineer at all hours. I have been brewing software since 2015, from old mainframes to the cloud. Right now, AI is on the stove.</p>
     <div class="row">
-        <div class="col-lg-7">
-            <h1>Hello, <br> I am Uday Singh</h1>
-            <h3>Perseverant, Web Developer, <br>
-            DevOps Engineer and Cloud Migration Expert.</h3>
-            <button type="button" class="btn btn-primary btn-lg mr-2" onclick="window.location.href='contact.html'">Hire me</button>
-            <!-- <a href="public/" download="Uday_Singh_CV.pdf"><button type="button" class="btn btn-outline-primary btn-lg ml-2">Get my CV</button></a> -->
-            <button type="button" class="btn btn-outline-primary btn-lg ml-2" onclick="window.open('public/Uday_Singh_CV.pdf')">Get my CV</button>
-        </div>
-            <div class="col-lg-5">
-                <div class="mainHeadImgcol">
-                    <img src="img/home-right.png" class="img-fluid" alt="GEEK">
-                </div>
-            </div>
+      <button id="pour" class="big">Pour a chai</button>
+      <button id="break" class="big danger">Break production</button>
     </div>
-</div>
-<!-- Main body end -->
- <!-- Sub Body 1 start -->
-<div class="container">
-    <br><br><br>
-    <div class="row">
-        <div class="col-lg-4">
-            <div class="mainHeadImgcol">
-                <img src="img/sub-1.jpg" class="img-fluid" alt="GEEK">
-            </div>
-        </div>
-        <div class="col-lg-8">
-            <h2><strong>Who is this Guy?</strong></h2>
-            <p>I am from Rajasthan, <strong>India</strong> and working in <strong>Mumbai</strong>. As a <strong>Senior Analyst and Application Developer</strong> I spend most of my time doing POCs (Proof of Concept) and Web Development . I am a chai lover, like to explore new places. During my day time you can find me reading some Articles, spending some quality time with my closed ones. During night time I do my own work to enhance my skills. <br> I am a perseverant and like challenges, I think this world would be more beautiful and peaceful if capable people start leading from the front.</p>
-        </div>
-    </div>
-</div>
-<!-- Sub Body 1 end -->
-<br><br>
-<!-- My skills body start -->
-<div class="container">
-    <h2 align='center'><strong>My Skills and Area of Expertise</strong></h2>
-    <h6 align='center'>I always try to do somthing Fabulous and Challenging</h6>
-    <br>
-    <table class="table table-striped">
-            <thead>
-              <tr>
-                <th scope="col">Area of Expertise</th>
-                <th scope="col">Skills</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Cloud (SaaS, PaaS)</th>
-                <td>AWS, Azure, Oracle Cloud</td>
-              </tr>
-              <tr>
-                <th scope="row">Languages and Frameworks</th>
-                <td>Node.js, GoLang or GO, JavaScript, C/C++, HTML</td>
-              </tr>
-              <tr>
-                <th scope="row">Databases, In-Memory Data store</th>
-                <td>Oracle, Mongo, Couchbase, Redis, Memcache</td>
-              </tr>
-              <tr>
-                <th scope="row">DevOps</th>
-                <td>Git, Gitlab, Jenkins, Terraform, Ansible</td>
-              </tr>
-              <tr>
-                <th scope="row">Deployment</th>
-                <td>Docker, Kubernetes, ECS</td>
-              </tr>
-              <tr>
-                <th scope="row">Messaging, Streaming and Queues</th>
-                <td>Kafka, Confluent, RabbitMQ</td>
-              </tr>
-              <tr>
-                <th scope="row">Monitoring</th>
-                <td>ELK (Elastic Search, Logstash, Kibana), CloudWatch, Rancher</td>
-              </tr>
-              <tr>
-                <th scope="row">Operating System</th>
-                <td>Linux, Windows</td>
-              </tr>
-            </tbody>
-          </table>
-</div>
-<!-- My skilles body end -->
-
-<br><br>
-<!-- Footer start -->
-<!-- Footer -->
-<footer>
-
-<!-- Footer Elements -->
-<div class="container text-center" >
-<img src="img/cover.png" class="img-fluid" alt="Uday Singh">
-  <!-- Grid row-->
-  <div class="row">
-
-    <!-- Grid column -->
-    <div class="col-md-12 py-3">
-
-        <!-- Facebook -->
-        <a class="fb-ic" href="https://www.facebook.com/udaysingh92" target="_blank">
-          <i class="fab fa-facebook-f fa-lg white-text mr-md-5 mr-3 fa-2x"> </i>
-        </a>
-        <!-- Twitter -->
-        <a class="tw-ic" href="https://twitter.com/udays236" target="_blank">
-          <i class="fab fa-twitter fa-lg white-text mr-md-5 mr-3 fa-2x"> </i>
-        </a>
-        <!--Linkedin -->
-        <a class="li-ic" href="https://www.linkedin.com/in/uday-singh-55438343/" target="_blank">
-          <i class="fab fa-linkedin-in fa-lg white-text mr-md-5 mr-3 fa-2x"> </i>
-        </a>
-        <!--GitHub-->
-        <a class="pin-ic" href="https://github.com/udaysingh236" target="_blank">
-          <i class="fab fa-github fa-lg white-text fa-2x"> </i>
-        </a>
-    </div>
-    <!-- Grid column -->
-
+    <p id="say" class="say" role="status">Ketli the kettle is on duty. Aaiye, baithiye!</p>
   </div>
-  <!-- Grid row-->
+  <svg id="stall" class="stall" viewBox="40 10 740 610" role="img" aria-label="A blue roadside chai stall in the rain. A steel kettle with a face sits on the stove next to a glass, and a street dog naps in front.">
+    <defs>
+      <linearGradient id="steel" x1="0" x2="1"><stop stop-color="#f4f7fb"/><stop offset="1" stop-color="#9fb0c6"/></linearGradient>
+      <linearGradient id="chai" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#e09a55"/><stop offset="1" stop-color="#b8622a"/></linearGradient>
+      <clipPath id="glass"><path d="M308 356h60l-9 74h-42z"/></clipPath>
+      <clipPath id="body"><ellipse rx="82" ry="62"/></clipPath>
+    </defs>
+    <path fill="#7a2550" d="M130 180h540v260H130z"/>
+    <path fill="#ffb52e" opacity=".22" d="M250 232 130 440h330z"/>
+    <path fill="#5b1a3e" d="M150 262h200v10H150zM500 262h150v10H500z"/>
+    <g id="shelf"></g>
+    <path stroke="#3b1028" stroke-width="3" d="M250 180v40"/><circle cx="250" cy="232" r="13" fill="#ffe08a"/>
+    <path fill="#0b3fa3" d="M118 150h22v440h-22zM660 150h22v440h-22z"/>
+    <path fill="#1f6bff" d="M96 130h608l34 52H62z"/><path fill="#0d49c4" d="M400 130h304l34 52H400z"/>
+    <g id="scallop"></g>
+    <g><path fill="#8f1240" d="M176 30h452v104H176z"/><path fill="#ffc21a" d="M168 22h452v104H168z"/><path fill="none" stroke="#d81e5b" stroke-width="5" d="M179 33h430v82H179z"/>
+      <text x="394" y="78" text-anchor="middle" font-family="Modak,'Baloo 2',sans-serif" font-size="43" fill="#c4144f">Uday's Chai Tapri</text>
+      <text x="394" y="104" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="600" font-size="17" fill="#4a0f2b">99.9% uptime, 0.1% chai break</text></g>
+    <path fill="#0b3fa3" d="M104 440h592v150H104z"/><path fill="#ffc21a" d="M90 428h620v18H90z"/><path fill="#d99a00" d="M90 440h620v6H90z"/>
+    <g id="art"></g>
+    <path fill="#333a4a" d="M392 416h160v12H392z"/>
+    <g id="flame" fill="#ff7a1a"><path d="M432 416q-10-14 4-26 2 10 10 14 0 8-4 12zM470 416q-10-18 6-32 2 12 10 18 0 9-4 14zM510 416q-8-14 6-26 2 10 8 14 0 8-4 12z"/></g>
+    <g id="stream" opacity="0"><path fill="#c9742f" d="M334 292h8v130h-8z"/></g>
+    <g clip-path="url(#glass)"><path fill="#fff" opacity=".35" d="M300 350h80v90h-80z"/><g id="tea"><path fill="url(#chai)" d="M300 366h80v90h-80z"/><path fill="#f6d2a2" d="M300 366h80v6h-80z"/></g></g>
+    <path fill="none" stroke="#fff" stroke-width="3" d="M308 356h60l-9 74h-42zM320 362l5 62M338 362v62M356 362l-5 62"/>
+    <g id="kettle"><g id="lift">
+      <path fill="none" stroke="#2a3040" stroke-width="13" stroke-linecap="round" d="M-58-42C-50-118 50-118 58-42"/>
+      <path fill="#c5d0de" d="M-62 26-96-22-128-38-120-54-86-44-54-12z"/>
+      <ellipse rx="82" ry="62" fill="url(#steel)"/>
+      <g clip-path="url(#body)"><path fill="#7f91ab" opacity=".55" d="M-90 34Q0 74 90 0v70H-90z"/><path fill="#fff" opacity=".8" d="M-58-28q20-24 50-26l-4 9q-24 4-38 22z"/></g>
+      <g id="lid"><path fill="#aebccd" d="M-44-50q44-28 88 0z"/><circle cy="-68" r="9" fill="#2a3040"/></g>
+      <circle cx="-26" cy="-8" r="17" fill="#fff"/><circle cx="26" cy="-8" r="17" fill="#fff"/>
+      <g id="eyes" fill="#2a1020"><circle cx="-26" cy="-8" r="8"/><circle cx="26" cy="-8" r="8"/></g>
+      <path id="mouth" fill="none" stroke="#2a1020" stroke-width="5" stroke-linecap="round" d="M-18 22Q0 38 18 22"/>
+      <g fill="#ff9cae"><circle cx="-50" cy="14" r="8"/><circle cx="50" cy="14" r="8"/></g>
+    </g></g>
+    <g class="steam" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".7"><path d="M322 340q-12-16 0-30t0-30"/><path d="M350 336q-12-16 0-30t0-30"/></g>
+    <path fill="#5a1e47" d="M40 590h740v30H40z"/><ellipse cx="250" cy="606" rx="120" ry="7" fill="#f7a6a0" opacity=".5"/>
+    <g id="dog"><path class="tail" fill="none" stroke="#c98446" stroke-width="11" stroke-linecap="round" d="M752 574q22-6 18-26"/><path fill="#d9965a" d="M610 592q0-46 66-46 80 0 82 46z"/><path fill="#d9965a" d="M574 592q-8-50 32-52 38 0 38 52z"/><path fill="#9b5a2c" d="m584 548-14-24 28 14zM626 546l18-20-2 30z"/><path stroke="#3b1028" stroke-width="4" stroke-linecap="round" fill="none" d="M588 566q6 5 12 0M616 566q6 5 12 0"/><ellipse cx="607" cy="578" rx="7" ry="5" fill="#3b1028"/></g>
+    <g id="fire" aria-hidden="true"></g>
+  </svg>
+</section>
 
-</div>
-<!-- Footer Elements -->
+<div class="tail" aria-label="Painted truck tailgate"><span>Deploy OK Please</span><span class="opt">Use <code>git blame</code> at night</span><span class="opt">Buri nazar wale, tera build fail</span></div>
 
-<!-- Copyright -->
-<p align='center'>Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | <i class="fas fa-heart fa-lg" aria-hidden="true"></i> by <a href="https://udaysingh236.github.io/" target="_blank">Uday Singh</a></p>
-<!-- Copyright -->
+<section id="journey">
+  <h2>How the chai got here</h2>
+  <div class="track"><svg id="land" viewBox="0 0 1500 330" aria-hidden="true">
+    <path fill="#ffd9a0" d="M0 0h520v330H0z"/><path fill="#c9ecd6" d="M500 0h520v330H500z"/><path fill="#a9dcf5" d="M1000 0h500v330h-500z"/>
+    <circle cx="120" cy="80" r="42" fill="#ff7a3c"/>
+    <path fill="#e8a552" d="M0 270V210q130-60 260 0t260-10v70z"/><path fill="#b5533a" d="M270 206v-70h16v12h16v-12h16v12h16v-12h16v12h50v-32h14v12h14v-12h14v12h14v-12h14v90z"/><path fill="#7d3127" d="M346 206v-26q14-18 28 0v26z"/>
+    <path fill="#8a5a2b" d="M168 222v-22q-14-34 14-34 10-26 24 0 16-14 24 4 14 2 12 20l-8 32h-8v-22h-34v22zM240 172l14-28 14-4v10l-10 4-8 26z"/>
+    <path fill="#7ec48a" d="M500 270v-50q120-70 260-10t260-10v70z"/><g fill="#2f8f5b"><path d="M580 212q-40-10-24-46 6-34 40-26 38 0 32 40-4 34-34 32v34h-10zM920 206q-32-8-20-38 6-28 34-22 30 0 26 34-4 28-28 26v30h-10z"/></g>
+    <path fill="#fff4dc" d="M700 214v-74h100v74zM690 140l60-36 60 36z"/><path fill="#c4144f" d="M716 156h16v20h-16zM742 156h16v20h-16zM768 156h16v20h-16zM740 188h20v26h-20z"/>
+    <path fill="#4f9fd1" d="M1000 230h500v50h-500z"/><path fill="#5a6fae" d="M1030 230v-90h50v40h40V90h46v90h40v-60h40v110z"/><path fill="#e0b277" d="M1290 230v-86h26v-22q10-16 20 0v22h56v-22q10-16 20 0v22h26v86h-44v-34q-15-24-30 0v34h-16v-40q-6-14-12 0v40z"/>
+    <path fill="#5a3b2e" d="M0 268h1500v62H0z"/><path stroke="#c9b8a4" stroke-width="5" d="M0 280h1500"/><path stroke="#8b6a54" stroke-width="12" stroke-dasharray="10 22" d="M0 292h1500"/>
+    <g id="train"><g class="cars"></g></g>
+  </svg></div>
+  <ol class="stops">
+    <li><h3>Rajasthan</h3><p>Where I am from. Factory settings: strong chai, stronger opinions about chai.</p></li>
+    <li><h3>Indore, 2010 to 2014</h3><p>Bachelor of Engineering in Electrical and Electronics. Learned circuits, then left them for closures.</p></li>
+    <li><h3>Mumbai, 2015 onwards</h3><p>First job, first mainframe, first production incident. The rest is on the receipts below.</p></li>
+  </ol>
+</section>
 
-</footer>
-<!-- Footer -->
-<!-- Footer end -->
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
-  </body>
+<section id="menu"><h2>Today's menu</h2><p class="lead">Real skills, slightly unreal descriptions. No GST on opinions.</p><ul id="items"></ul></section>
+
+<section id="stove"><h2>On the stove now: AI engineering</h2>
+  <p class="lead">This batch is still brewing, so I won't call it aged. I am working through the full AI engineer path and learning it the hard way: by having to explain it to beginners.</p>
+  <ul id="pots"></ul></section>
+
+<section id="jars"><h2>Biscuit jars</h2><p class="lead">Things I have built. Dunk one. Physics, not me, decides if it survives.</p><ul id="shelfjars"></ul></section>
+
+<section id="bills"><h2>Past orders</h2><p class="lead">Kitchens I have worked in, billed fairly.</p><ul id="receipts"></ul></section>
+
+<section id="rush"><h2>Survive the 4 PM rush</h2><p class="lead">It is scaling, but with chai. Keep the kettle under 100° for 60 seconds. Spend your earnings before the office crowd arrives.</p>
+  <div class="game">
+    <div class="hud"><span>Time <b id="gT">60</b>s</span><span>Cash ₹<b id="gC">0</b></span><span>Served <b id="gS">0</b></span><span>Left angry <b id="gL">0</b></span></div>
+    <div class="heat"><i id="gH"></i><span>Kettle <b id="gHt">20</b>°</span></div>
+    <canvas id="gv" height="250" role="img" aria-label="Customers queueing at the chai stalls"></canvas>
+    <p id="gM" role="status">One stall. A calm afternoon. What could go wrong?</p>
+    <div class="shop">
+      <button id="bStall"><b>Open a stall</b><small>Horizontal scaling</small><em>₹60</em></button>
+      <button id="bCache"><b>Buy a thermos</b><small>Cache: some orders served instantly</small><em>₹90</em></button>
+      <button id="bQueue"><b>Hand out tokens</b><small>Queue: people wait longer</small><em>₹50</em></button>
+      <button id="gGo" class="big">Start the rush</button>
+    </div>
+  </div>
+</section>
+
+<section id="order"><h2>Place your order</h2>
+  <div class="orderbox">
+    <div class="picks" role="group" aria-label="Pick an order">
+      <button data-o="0" aria-pressed="true">Hire me</button><button data-o="1" aria-pressed="false">Collaborate</button><button data-o="2" aria-pressed="false">Just chai</button>
+    </div>
+    <div class="slip"><h3>Token no. <span id="tok">42</span></h3><p id="msg"></p>
+      <div class="row"><button id="copy" class="big">Copy this message</button><a class="big" href="https://www.linkedin.com/in/uday-singh-55438343/" target="_blank" rel="noopener">Send it on LinkedIn</a></div><p id="copied" role="status"></p></div>
+  </div>
+</section>
+</main>
+
+<main id="cv" hidden>
+  <h1>Uday Singh</h1><p>Associate Director, UBS. <a href="https://www.linkedin.com/in/uday-singh-55438343/">LinkedIn</a>, <a href="https://github.com/udaysingh236">GitHub</a>, <a href="https://seniordevnotes.in">Senior Dev Notes</a></p>
+  <h2>Summary</h2><p>Engineering leader building software since 2015: mainframe modernisation, cloud migration, backend services and DevOps. Currently upskilling in AI engineering.</p>
+  <h2>Experience</h2><div id="cvjobs"></div>
+  <h2>Skills</h2><ul id="cvskills"></ul>
+  <h2>AI engineering (in progress)</h2><ul id="cvai"></ul>
+  <h2>Projects</h2><ul id="cvproj"></ul>
+  <h2>Certifications</h2><p>Microsoft Azure AZ-900 and AZ-203. NCFM Financial Markets: A Beginners' Module.</p>
+  <h2>Education</h2><p>Bachelor of Engineering, Electrical and Electronics, Shri Vaishnav Institute of Technology and Science, Indore, 2010 to 2014.</p>
+</main>
+
+<footer><p>Phir milenge. Views, jokes and chai are my own, not my employer's.</p><p><a href="https://github.com/udaysingh236">GitHub</a><a href="https://www.linkedin.com/in/uday-singh-55438343/">LinkedIn</a><a href="https://twitter.com/udays236">X</a><a href="https://seniordevnotes.in">Senior Dev Notes</a></p></footer>
+
+<dialog id="incident" aria-labelledby="incT"><h2 id="incT">Incident report: the tapri is on fire</h2>
+  <dl><dt>16:00</dt><dd>A visitor pressed a button clearly marked "Break production".</dd><dt>16:01</dt><dd>Stall caught fire. Monitoring stayed green because monitoring was also on fire.</dd><dt>16:02</dt><dd>Someone asked, "Did we try restarting the kettle?"</dd><dt>16:03</dt><dd>We restarted the kettle. It worked. Nobody knows why.</dd></dl>
+  <p><b>Root cause:</b> you. But this is a blameless review, so: "a visitor-shaped configuration change".</p><p><b>Action item:</b> remove the button. Priority: low. Assigned to: the dog.</p>
+  <button id="fix" class="big">Restart the kettle</button></dialog>
+<script src="app.js"></script>
+</body>
 </html>
