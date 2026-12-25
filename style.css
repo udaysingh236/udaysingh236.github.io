@@ -86,7 +86,7 @@ div.tail{display:flex;justify-content:space-around;gap:24px;padding:16px 5vw;bac
 
 #order{background:var(--pink);color:#fff}
 .orderbox{display:grid;grid-template-columns:4fr 7fr;gap:28px;margin-top:28px}.picks{display:grid;gap:12px}.picks button{font:800 26px "Baloo 2";text-align:left;padding:12px 22px}.picks [aria-pressed=true]{background:var(--gold)}
-.slip{background:var(--cream);color:var(--ink);padding:28px;border-radius:12px}.slip #msg{font-size:20px;margin:14px 0 22px;min-height:93px}#copied{min-height:26px;margin-top:12px;font-weight:600}
+.slip{background:var(--cream);color:var(--ink);padding:28px;border-radius:12px}.slip #msg{font-size:20px;margin:14px 0 22px;min-height:93px}.addr{margin-top:18px}.addr a{font-weight:700;overflow-wrap:anywhere}#copied{min-height:26px;margin-top:12px;font-weight:600}
 
 footer{background:var(--ink);color:var(--cream);padding:34px max(5vw,16px,calc(50vw - 620px));display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px}footer a{display:inline-block;padding:10px 0;margin-right:20px}
 

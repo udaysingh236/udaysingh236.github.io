@@ -124,9 +124,9 @@ $('boring').onclick = () => {
 
 /* ---------- Orders ---------- */
 const picks = [...document.querySelectorAll('[data-o]')];
-const pick = i => { picks.forEach((b, k) => b.setAttribute('aria-pressed', k === i)); $('msg').textContent = orders[i]; $('tok').textContent = [42, 404, 418][i]; $('copied').textContent = i == 2 ? '418: I am a teapot. Best possible status code.' : ''; };
+const pick = i => { picks.forEach((b, k) => b.setAttribute('aria-pressed', k === i)); $('msg').textContent = orders[i]; $('tok').textContent = [42, 404, 418][i]; $('mail').href = `mailto:udaysingh236@gmail.com?subject=${encodeURIComponent(['A role for you', 'Let us build something', 'Just chai'][i])}&body=${encodeURIComponent(orders[i])}`; $('copied').textContent = i == 2 ? '418: I am a teapot. Best possible status code.' : ''; };
 picks.forEach((b, i) => b.onclick = () => pick(i)); pick(0);
-$('copy').onclick = async () => { try { await navigator.clipboard.writeText($('msg').textContent); $('copied').textContent = 'Copied. Now paste it on LinkedIn.'; } catch { $('copied').textContent = 'Copy was blocked. Select the text above instead.'; } };
+$('copy').onclick = async () => { try { await navigator.clipboard.writeText($('msg').textContent); $('copied').textContent = 'Copied. Now paste it in a mail or on LinkedIn.'; } catch { $('copied').textContent = 'Copy was blocked. Select the text above instead.'; } };
 
 /* ---------- Game: queueing theory, but thirsty ---------- */
 const fresh = () => ({ t: 0, cash: 40, served: 0, lost: 0, heat: 20, q: [], stalls: 1, cache: 0, token: 0, arr: 0, work: 0, on: false, end: '' });
